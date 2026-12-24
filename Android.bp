@@ -1,0 +1,94 @@
+// Closed Vivante/Marvell display libraries of the SM-G531F, taken unchanged from Android 9 except for their dependency lists
+
+cc_prebuilt_library_shared {
+    name: "libGAL",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libGAL.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgcu",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libgcu.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libHWComposerGC",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libHWComposerGC.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libGLSLC",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libGLSLC.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libVSC",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libVSC.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgputex",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/libgputex.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libEGL_MRVL",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/egl/libEGL_MRVL.so"],
+    relative_install_path: "egl",
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libGLESv1_CM_MRVL",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/egl/libGLESv1_CM_MRVL.so"],
+    relative_install_path: "egl",
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libGLESv2_MRVL",
+    vendor: true,
+    owner: "samsung",
+    srcs: ["lib/egl/libGLESv2_MRVL.so"],
+    relative_install_path: "egl",
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
