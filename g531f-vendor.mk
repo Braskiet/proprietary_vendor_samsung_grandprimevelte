@@ -1,5 +1,3 @@
-PRODUCT_SOONG_NAMESPACES += vendor/samsung/grandprimevelte
-
 PRODUCT_PACKAGES += \
     libGAL \
     libgcu \
