@@ -92,3 +92,286 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     prefer: true,
 }
+
+// --- modem and GPS programs ---
+
+cc_prebuilt_library_shared {
+    name: "libMILV",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libMILV.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libagps_hal",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libagps_hal.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libatchannel",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libatchannel.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libatparser",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libatparser.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libatserver",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libatserver.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libfactoryutil",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libfactoryutil.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmtel",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libmtel.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmtelif",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libmtelif.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libomission_avoidance",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libomission_avoidance.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsec-ril",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libsec-ril.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsecnativefeature",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libsecnativefeature.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsecril-client",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libsecril-client.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libstlport",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libstlport.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libwtpsp_ss",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libwtpsp_ss.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libtee_client",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/lib/libtee_client.so"],
+    strip: { none: true },
+    check_elf_files: false,
+    prefer: true,
+}
+
+cc_prebuilt_binary {
+    name: "at_distributor",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/at_distributor"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "at_router",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/at_router"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "cploader",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/cploader"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "diag",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/diag"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "eeh",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/eeh"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "gpslpm_srv",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/gpslpm_srv"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "IMLLog",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/IMLLog"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "nvm",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/nvm"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "pppmodem",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/pppmodem"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "teec_sstd_ca",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/teec_sstd_ca"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
+    name: "telmon",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["proprietary/bin/telmon"],
+    strip: { none: true },
+    check_elf_files: false,
+}
+
+sh_binary {
+    name: "tel_launch.sh",
+    vendor: true,
+    src: "proprietary/bin/tel_launch.sh",
+}
+
+sh_binary {
+    name: "run_composite.sh",
+    vendor: true,
+    src: "proprietary/bin/run_composite.sh",
+}
+
+sh_binary {
+    name: "backup_log.sh",
+    vendor: true,
+    src: "proprietary/bin/backup_log.sh",
+}
+
+sh_binary {
+    name: "tel_lpm.sh",
+    vendor: true,
+    src: "proprietary/bin/tel_lpm.sh",
+}
+
+// The old programs ask for libstdc++.so; Android 17 installs the vendor copy as libstdc++_vendor.so
+install_symlink {
+    name: "g531f_libstdc++_symlink",
+    vendor: true,
+    installed_location: "lib/libstdc++.so",
+    symlink_target: "libstdc++_vendor.so",
+}
